@@ -3,6 +3,12 @@
 <p align="center"><strong>《三角洲行动》安卓开箱统计与特勤处自动制造工具</strong></p>
 <p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">下载 v1.2.0 正式版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
 
+[![爆率手账 v1.2.0 宣传片封面，点击下载 60 秒实机演示](docs/images/cover-v1.2.0.png)](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-Promo-1080p60.mp4)
+
+**[下载 60 秒宣传片](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-Promo-1080p60.mp4)**　·　1080p / 60 fps / MP4 / 241 MB　·　[高清封面](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-Cover.png)
+
+小米 15 实机演示了开箱记录、物品回查与制造收益榜。自动领取和队列续产部分使用流程动画。
+
 今天搜了多少个保险箱，几箱出了金？工作台还有多久完工，下一轮该造什么？爆率手账把这两件事放在手机上完成。局内自动记录开箱，局后能逐条核对样本。离开对局后，可以按四站的完工时间领取产物，再按设好的队列续产。
 
 > [!WARNING]
