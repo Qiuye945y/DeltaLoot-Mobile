@@ -51,7 +51,26 @@
 - **自动制造**　`CollectTask.java` 识别站点状态并检查操作反馈。确认出现制造倒计时后，`Production.java` 更新开工次数，只有当前队首仍与本次计划一致时才推进队列。这样可以避免点过制造按钮却没有开工时提前扣减次数。
 - **行情匹配**　`StationMarket.java` 按游戏物品 ID 匹配交易行单价和更新时间。`ProfitPlan.java` 则按制造站和等级筛选配方，用预计净利除以制造小时数，供收益榜和最高时薪策略共用。
 
+### 8. v1.2.2 的识别与屏幕适配
+
+`Tracker.java` 按同一开箱的物品格汇总多帧读数，分别核对弹药型号与堆叠数量。数量证据不足时不直接填 1。撤离过程中避免用结算页或大厅画面覆盖最后一次有效背包快照。
+
+`ManufacturePage.java` 先归一化名称，再比对多个标题区域，要求完整型号匹配。返回操作会核对页面特征并等待连续帧确认。对同一页面限制重复返回，避免识别不稳定时连续点击。同步和自动制造共用进入总览的逻辑，只有自动制造会执行领取、补料和开工。
+
+`SafeArea.java` 在旋转预览之前读取系统报告的显示缺口、系统栏和手势区域。适用系统上还会计算圆角和瀑布屏边缘。旧系统由窗口管理器负责避让。`PreviewBounds.java` 按可用宽高计算预览矩形和工具栏位置。触控按预览矩形映射到 1280 × 720 的虚拟屏，识别坐标保持不变。
+
+`GameSound.java` 只对目标游戏包处理 PLAY_AUDIO。`Main.java` 结合前台状态、用户偏好和任务唤醒状态管理窗口亮屏标志。
+
 ### 验证范围
+
+| 验证项目 | 本轮结果 |
+| --- | --- |
+| 小米 15 实机 | 从模式选择页、技术中心 XCOG 突击 3.5 倍瞄准镜详情页分别返回总览并同步四站。验证前后台亮屏切换、全屏侧栏和退出操作。 |
+| 配方截图 | 用三种缩放比例回放 OLIGHT WARRIOR 3S 战术手电样本，识别完整名称与「一键补齐」按钮。 |
+| 开箱录屏 | 同一段普通零号大坝录屏中，已确认记录由 24 条变为 23 条，待核由 12 条变为 3 条，总数由 36 条变为 26 条。过滤也可能漏掉有效样本，单段回放无法推算总体准确率。 |
+| 其他屏型 | 16 组布局模拟通过，仍需其他机型实测。 |
+
+本轮未在游戏内实际领取、购买补料或开工。长时间循环、Root 授权与不同系统的声音控制仍需更多实机反馈。
 
 普通零号大坝同一段原片回放中，2.0 Beta 2 和 Beta 3 均有 24 条自动入账，待核从 36 条降至 12 条。这个对比仅反映该片段的记录数量变化。不同地图、复杂弹药堆叠、遮挡与结算栏仍可能误读。
 
@@ -59,7 +78,7 @@
 
 ### 从源码构建
 
-从[对应发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0)下载 `DeltaLoot-Mobile-v1.2.0-source.zip`，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建产生的签名与发行签名不同。
+从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.2)下载 `DeltaLoot-Mobile-v1.2.2-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建产生的签名与发行签名不同。
 
 制造模块源码、依赖和许可在 `station-component/` 中。`UPSTREAM.txt` 记录原仓库与提交，`LICENSE` 为 GNU AGPL v3，`assets/THIRD-PARTY.md` 列出依赖和资源来源。
 
