@@ -61,6 +61,12 @@
 
 `GameSound.java` 只对目标游戏包处理 PLAY_AUDIO。`Main.java` 结合前台状态、用户偏好和任务唤醒状态管理窗口亮屏标志。
 
+### 9. v1.2.4 的游戏分身与窗口预览
+
+`GameSpace.java` 只列出手账所在用户下可解析国服游戏入口的系统 CLONE 子资料。保存系统用户编号和分身序列号，重建分身后即使编号复用也必须重新选择。`StationStores.java` 对原应用沿用已有存储，对分身使用独立的制造偏好和运行日志。
+
+`ScreenService.java` 按所选用户启动游戏，连续两次检查目标虚拟屏上的焦点是否属于该用户的游戏。自动手势发出前再次核对焦点。启动、静音和结束游戏均使用选定的用户编号。`Console.attachPreview()` 将小窗和声音提示放在连接区，`Main.updatePreviewTarget()` 在小窗和全屏之间切换同一条画面流。
+
 ### 验证范围
 
 | 验证项目 | 本轮结果 |
@@ -78,7 +84,7 @@
 
 ### 从源码构建
 
-从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.2)下载 `DeltaLoot-Mobile-v1.2.2-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建产生的签名与发行签名不同。
+从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4)下载 `DeltaLoot-Mobile-v1.2.4-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建产生的签名与发行签名不同。
 
 制造模块源码、依赖和许可在 `station-component/` 中。`UPSTREAM.txt` 记录原仓库与提交，`LICENSE` 为 GNU AGPL v3，`assets/THIRD-PARTY.md` 列出依赖和资源来源。
 
