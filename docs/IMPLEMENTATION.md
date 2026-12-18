@@ -67,9 +67,17 @@
 
 `ScreenService.java` 按所选用户启动游戏，连续两次检查目标虚拟屏上的焦点是否属于该用户的游戏。自动手势发出前再次核对焦点。启动、静音和结束游戏均使用选定的用户编号。`Console.attachPreview()` 将小窗和声音提示放在连接区，`Main.updatePreviewTarget()` 在小窗和全屏之间切换同一条画面流。
 
+### 10. v1.2.5 的全屏定位和联网控制
+
+`Ocr.textBoxes` 使用本地检测模型查找游戏虚拟屏上的文字区域，`LineReader` 识别各行并计算置信度。`ScreenText` 先按四站名称和排列计算卡片的位置、比例，再定位倒计时和状态。配方按列表与详情分区，完整核对型号，避免把批量标记当成弹种。检测到多个相同候选或目标移动时暂停。无文字图标、金额及最终购买仍保留专门的校验规则。
+
+`DailyMaps` 向 Moligod 请求公开的地图密码。程序按北京时间核对日期，保留前导零，跨日隐藏过期缓存。`Privacy` 与 `NetworkPolicy` 管理六类手账请求、签名和进程内事件。详见[联网策略和核查边界](PRIVACY.md)。
+
 ### 验证范围
 
-| 验证项目 | 本轮结果 |
+构建 55 使用四站总览、工作台弹药、技术中心手电三张实机画面，分别回放原图与缩放偏移样本，六组通过。新定位逻辑尚未完成真机领取、购买和开工验证。以下表格列出以往版本的测试记录。
+
+| 验证项目 | 历史结果 |
 | --- | --- |
 | 小米 15 实机 | 从模式选择页、技术中心 XCOG 突击 3.5 倍瞄准镜详情页分别返回总览并同步四站。验证前后台亮屏切换、全屏侧栏和退出操作。 |
 | 配方截图 | 用三种缩放比例回放 OLIGHT WARRIOR 3S 战术手电样本，识别完整名称与「一键补齐」按钮。 |
@@ -84,7 +92,7 @@
 
 ### 从源码构建
 
-从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4)下载 `DeltaLoot-Mobile-v1.2.4-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建产生的签名与发行签名不同。
+从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5)下载 `DeltaLoot-Mobile-v1.2.5-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建的签名与发行签名不同。请按 README.txt 使用自己的证书配置 NetworkPolicy.CERT，否则签名检查会停用敏感功能。
 
 制造模块源码、依赖和许可在 `station-component/` 中。`UPSTREAM.txt` 记录原仓库与提交，`LICENSE` 为 GNU AGPL v3，`assets/THIRD-PARTY.md` 列出依赖和资源来源。
 

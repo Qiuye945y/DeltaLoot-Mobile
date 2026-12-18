@@ -1,11 +1,11 @@
 <h1 align="center">爆率手账 · DeltaLoot Mobile</h1>
 
 <p align="center"><strong>《三角洲行动》安卓开箱统计与特勤处自动制造工具</strong></p>
-<p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">v1.2.0 正式版</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4">v1.2.4 测试版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">v1.2.0 正式版</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5">v1.2.5 测试版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
 
 [![爆率手账 v1.2.3 功能演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Cover.png)](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4)
 
-[下载 v1.2.4 测试版 APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.4/DeltaLoot-Mobile-v1.2.4.apk) · [查看更新说明](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4) · [v1.2.3 轻量版演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4) · [1080p60 高码率原片](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Promo-1080p60.mp4)
+[下载 v1.2.5 测试版 APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/DeltaLoot-Mobile-v1.2.5.apk) · [查看更新说明](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5) · [v1.2.3 轻量版演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4) · [1080p60 高码率原片](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Promo-1080p60.mp4)
 
 视频展示 v1.2.3 的主要功能，部分画面使用示例数据。v1.2.4 新增的分身切换和小窗修复见下方说明。
 
@@ -13,6 +13,18 @@
 
 > [!WARNING]
 > 自动制造会操作游戏，可能带来账号限制或游戏资源损失。第一次请先同步四站并核对结果。**常规任务请先核对补料限额**，只想用现有材料时，开启「限制每站补料预算」并将各站填为 0。
+
+## 自动制造在哪里运行
+
+**只在手机本地运行，不调用云电脑。** 手账通过 Shizuku 或 Root 创建虚拟屏，启动手机上选定的游戏，识别画面并操作。游戏自身需要联网。手账另会获取行情、地图每日密码、图标和更新。配置了 Webhook 后可以推送任务状态。打开反馈页前请检查将传给 GitHub 的内容。
+
+若发现陌生电脑登录、异常交易或点券变化，立即停止任务、关闭虚拟屏、撤销授权，核实登录设备，修改密码并联系腾讯客服。请勿向任何人提供验证码或登录二维码。详见[联网策略与账号异常处置](docs/PRIVACY.md)。
+
+## v1.2.5 测试版 · 全屏 OCR 定位与每日密码
+
+首页新增六图每日密码，可点按复制并调整卡片位置。制造模块在本机检测全屏文字，按站名定位卡片，区分配方列表与详情，再复核按钮。工作台修正弹药批量标记导致的核对超时。新版使用前说明和指南解释首次同步、预算与数据去向。设置新增联网总开关、六项独立开关、请求事件与签名核对。
+
+**验证范围**　构建 55 已通过六组实机画面回放，真机完整领取和续产流程待验证。首次使用请先点「同步四站状态」，确认实例、角色和补料限额。联网开关仅管理手账的六类业务请求，详见[实测边界](docs/PRIVACY.md)。
 
 ## v1.2.4 测试版更新
 
@@ -28,7 +40,7 @@
 
 | 打开这里 | 可以做什么 |
 | --- | --- |
-| 首页 | 启动实时识别、查看今日样本与虚拟屏兼容提示。测试版还展示四站进度和近七天开箱趋势。右上角检查更新，下滑打开赛季战绩和图鉴。 |
+| 首页 | 启动实时识别、查看今日样本与虚拟屏兼容提示。测试版还展示地图每日密码、四站进度和近七天开箱趋势。右上角检查更新，下滑打开赛季战绩和图鉴。 |
 | 统计 | 按地图、难度、容器和时间筛选。对照「仅确认」与「含待核」，查看每件物品最近 50 条记录、交易行报价、来源和时间。 |
 | 对局 | 核对撤离前背包、导入行动收获截图，修正误识别，勾选或全选删除待核。 |
 | 制造 | 同步技术中心、工作台、制药台和防具台。按收益榜选配方，配置队列、补料上限和运行计划，查看任务记录。 |
@@ -39,11 +51,11 @@
 | 通道 | 下载与校验 |
 | --- | --- |
 | [正式版 v1.2.0](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/SHA256SUMS-v1.2.0.txt) |
-| [测试版 v1.2.4](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.4/DeltaLoot-Mobile-v1.2.4.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.4/DeltaLoot-Mobile-v1.2.4-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.4/SHA256SUMS-v1.2.4.txt) |
+| [测试版 v1.2.5](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/DeltaLoot-Mobile-v1.2.5.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/DeltaLoot-Mobile-v1.2.5-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/SHA256SUMS-v1.2.5.txt) |
 
 手机安装请选择 APK。自行构建请下载对应版本的 `DeltaLoot-Mobile-版本号-source.zip`。GitHub 自动生成的 Source code 压缩包只含项目文档和封面。
 
-**升级前先导出 JSON，停止任务并关闭虚拟屏。** v1.2.4 测试版构建号为 51，v1.2.0 正式版为 31。使用相同签名可从正式版覆盖升级。安装测试版后通常无法直接覆盖退回旧正式版，关闭测试通道也不会降级。请勿为降级直接卸载，以免丢失本机记录。
+**升级前先导出 JSON，停止任务并关闭虚拟屏。** v1.2.5 测试版构建号为 55，v1.2.0 正式版为 31。使用相同签名可从正式版覆盖升级。安装测试版后通常无法直接覆盖退回旧正式版，关闭测试通道也不会降级。请勿为降级直接卸载，以免丢失本机记录。
 
 | 想使用的功能 | 设备与授权 |
 | --- | --- |
@@ -87,6 +99,11 @@
 | [v1.2.0 正式版](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0) | [开箱记录、物品回查与制造收益榜 · 60 秒](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-Promo-1080p60.mp4) | [原版封面](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-Cover.png) |
 
 ## 版本沿革
+
+### [v1.2.5 测试版 · 全屏 OCR 定位与每日密码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5)
+
+- 构建 55 在本机识别虚拟屏文字，按四站标题计算位置，复核配方型号与按钮。
+- 新增每日地图密码、六类联网开关、请求记录、安装包摘要与开屏图解。
 
 ### [v1.2.4 测试版 · 双开分身与预览修复](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.4)
 
@@ -151,7 +168,7 @@
 **秋叶里的叶子（Qiuye945y）** 负责安卓端二次创作、移植与维护，开发由 **GPT-6.2 Sol** 辅助完成。把每局搜到的物品记录下来、算清容器爆率，再把反复上线收菜的操作交给队列，是这次移动端整合的出发点。[移动端项目](https://github.com/Qiuye945y/DeltaLoot-Mobile)
 
 - **特别感谢 B 站「小仓鼠的vibe工具」** 创作原版 DeltaLoot。按容器积累个人开箱样本、按品质与物品计算出现率的思路源自原作。移动端沿用了原版 0.4.4 的物品资料和识别模板，并针对手机横屏、背包和结算画面调整了识别流程。[原作者视频](https://www.bilibili.com/video/BV1tYJh6SEgo/)
-- **特别感谢 iras1 与「特勤处助手」的贡献者** 开放制造模块的实现。爆率手账移植并改造了虚拟屏、四站识别、领取与续产、队列调度、补料预算和收益排行等核心代码，重新设计了移动端入口、操作布局与授权流程。[v1.2.4 配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.4/DeltaLoot-Mobile-v1.2.4-source.zip)保留[上游提交](https://github.com/iras1/DeltaForceAssistant-Android/tree/b578e427925809d4b7609756437c2d66673fa88a)信息、GNU AGPL v3 许可证和第三方说明。[特勤处助手](https://github.com/iras1/DeltaForceAssistant-Android) · [参考版本 v1.0.2](https://github.com/iras1/DeltaForceAssistant-Android/releases/tag/v1.0.2)
+- **特别感谢 iras1 与「特勤处助手」的贡献者** 开放制造模块的实现。爆率手账移植并改造了虚拟屏、四站识别、领取与续产、队列调度、补料预算和收益排行等核心代码，重新设计了移动端入口、操作布局与授权流程。[v1.2.5 配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/DeltaLoot-Mobile-v1.2.5-source.zip)保留[上游提交](https://github.com/iras1/DeltaForceAssistant-Android/tree/b578e427925809d4b7609756437c2d66673fa88a)信息、GNU AGPL v3 许可证和第三方说明。[特勤处助手](https://github.com/iras1/DeltaForceAssistant-Android) · [参考版本 v1.0.2](https://github.com/iras1/DeltaForceAssistant-Android/releases/tag/v1.0.2)
 - 感谢 **quensol 与 MaaDeltaForce 贡献者** 整理四站配方和制造时薪计算方法，感谢 **Moligod** 提供交易行报价、材料价格和制造收益数据。[MaaDeltaForce](https://github.com/quensol/MaaDeltaForce) · [Moligod](https://moligod.com/)
 - 感谢 **RikkaApps、RikkaW 和 topjohnwu** 提供 Shizuku 管理器、Shizuku API 与 libsu，支持两种授权方式。内置的 Shizuku 13.6.0 保留官方签名，并已与官方发行 APK 核对 SHA-256。[Shizuku](https://github.com/RikkaApps/Shizuku/releases/tag/v13.6.0) · [Shizuku API](https://github.com/RikkaApps/Shizuku-API) · [libsu](https://github.com/topjohnwu/libsu)
 - 感谢 **PaddleOCR、RapidOCR、MaaCommonAssets、ONNX Runtime 与 OpenCV** 的开发者和维护者，为手机端文字识别、模型推理和图像处理提供模型、资源与工具。[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [RapidOCR](https://github.com/RapidAI/RapidOCR) · [MaaCommonAssets](https://github.com/MaaXYZ/MaaCommonAssets) · [ONNX Runtime](https://github.com/microsoft/onnxruntime) · [OpenCV](https://github.com/opencv/opencv)
