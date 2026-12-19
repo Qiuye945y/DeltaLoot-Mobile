@@ -179,7 +179,9 @@ v1.2.6 起，先选择「普通容器」或「战利品」。例如搜了 10 个
 
 ## 💙 作者与致谢
 
-**秋叶里的叶子（Qiuye945y）** 负责安卓端二次创作、移植与维护，开发由 **GPT-6.2 Sol** 辅助完成。把每局搜到的物品记录下来、算清容器爆率，再把反复上线收菜的操作交给队列，是这次移动端整合的出发点。[移动端项目](https://github.com/Qiuye945y/DeltaLoot-Mobile)
+**秋叶里的叶子** · [Qiuye945y](https://github.com/Qiuye945y) · [爱发电主页](https://ifdian.net/a/Qiuye945y)
+
+负责安卓端二次创作、移植与维护，开发由 **GPT-6.2 Sol** 辅助完成。把每局搜到的物品记录下来、算清容器爆率，再把反复上线收菜的操作交给队列，是这次移动端整合的出发点。[移动端项目](https://github.com/Qiuye945y/DeltaLoot-Mobile)
 
 - **特别感谢 B 站「小仓鼠的vibe工具」** 创作原版 DeltaLoot。按容器积累个人开箱样本、按品质与物品计算出现率的思路源自原作。移动端沿用了原版 0.4.4 的物品资料和识别模板，并针对手机横屏、背包和结算画面调整了识别流程。[原作者视频](https://www.bilibili.com/video/BV1tYJh6SEgo/)
 - **特别感谢 iras1 与「特勤处助手」的贡献者** 开放制造模块的实现。爆率手账移植并改造了虚拟屏、四站识别、领取与续产、队列调度、补料预算和收益排行等核心代码，重新设计了移动端入口、操作布局与授权流程。[v1.2.5 配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.5/DeltaLoot-Mobile-v1.2.5-source.zip)保留[上游提交](https://github.com/iras1/DeltaForceAssistant-Android/tree/b578e427925809d4b7609756437c2d66673fa88a)信息、GNU AGPL v3 许可证和第三方说明。[特勤处助手](https://github.com/iras1/DeltaForceAssistant-Android) · [参考版本 v1.0.2](https://github.com/iras1/DeltaForceAssistant-Android/releases/tag/v1.0.2)
