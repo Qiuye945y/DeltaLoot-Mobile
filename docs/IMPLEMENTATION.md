@@ -21,7 +21,7 @@
 
 ### 3. 把连续画面变成一次开箱
 
-`Tracker.accept()` 跟踪容器是否打开、物品是否还在显现，以及是否离开了界面。一次容器搜索聚合成一条记录。物品识别结果需要跨帧复现才能通过稳定性检查。
+`Tracker.accept()` 跟踪容器是否打开、物品是否还在显现，以及是否离开了界面。一次容器搜索聚合成一条记录。通常需要跨帧确认。v1.2.6 对关箱前仅短暂显示的物品增加图标和文字交叉核对。
 
 `Tracker.finish()` 丢弃搜索中断或证据不足的片段。同一局内，10 秒内再次识别出相同容器名与物品组合时，会按疑似重复过滤。因此短时间内搜到内容相同的两个箱子，也可能少记一个。
 
@@ -73,7 +73,17 @@
 
 `DailyMaps` 向 Moligod 请求公开的地图密码。程序按北京时间核对日期，保留前导零，跨日隐藏过期缓存。`Privacy` 与 `NetworkPolicy` 管理六类手账请求、签名和进程内事件。详见[联网策略和核查边界](PRIVACY.md)。
 
+### 11. v1.2.6 的录屏回查与战利品统计
+
+- `VideoReview.java` 平时每 250 毫秒取一帧，开箱后改为每 125 毫秒。若界面消失前仍未确认结果，`Tracker.recoverClose()` 在前一个采样间隔内最多补查 3 个时刻。回查使用独立的标题识别状态，必须有完成画面和物品证据。实时共享无法倒回历史帧。
+- `Mobile.java` 识别右侧战利品区域和电脑破译结果。战利品按多帧确认的同屏数量计数，避免滚动时反复累加。`assets/v2.js` 在筛选记录和物品明细时先区分两类样本。
+- 配方选择后重新读取技术中心的完整标题。标题缺字时扩大读取范围，继续核对目标型号与按钮，保留有歧义时的暂停逻辑。
+
 ### 验证范围
+
+v1.2.6 的电脑回放在一段约 19 分钟的录屏中得到 56 条普通容器记录和 3 包战利品。按清单拆分的 53 项里，50 项可按名称和顺序匹配，另有一组相邻次序差异。部分配件只能确认数量。清单与录屏还有未配对项，以上数字不能当作识别准确率。
+
+小米 15 的构建 57 预览确认 7 箱普通容器和 1 包战利品，构建 58 在另一段快速关箱测试中确认 4 箱。构建 59 加入作者主页入口并完成覆盖安装。技术中心 AUG 只做了截图回放，本轮未在游戏内购买或续产。
 
 构建 55 使用四站总览、工作台弹药、技术中心手电三张实机画面，分别回放原图与缩放偏移样本，六组通过。新定位逻辑尚未完成真机领取、购买和开工验证。以下表格列出以往版本的测试记录。
 
@@ -92,7 +102,7 @@
 
 ### 从源码构建
 
-从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5)下载 `DeltaLoot-Mobile-v1.2.5-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建的签名与发行签名不同。请按 README.txt 使用自己的证书配置 NetworkPolicy.CERT，否则签名检查会停用敏感功能。
+从[测试版发行页](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.6)下载 `DeltaLoot-Mobile-v1.2.6-source.zip`，或选择[正式版配套源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip)，解压后阅读 `README.txt` 与 `STATION-INTEGRATION.txt`。在 Windows 上准备 JDK 21、Python 3 与 Android 35 SDK，按说明运行 `sdk.py` 和 `build.py`。构建产物在工程上一级的 `outputs`。自行构建的签名与发行签名不同。请按 README.txt 使用自己的证书配置 NetworkPolicy.CERT，否则签名检查会停用敏感功能。
 
 制造模块源码、依赖和许可在 `station-component/` 中。`UPSTREAM.txt` 记录原仓库与提交，`LICENSE` 为 GNU AGPL v3，`assets/THIRD-PARTY.md` 列出依赖和资源来源。
 
