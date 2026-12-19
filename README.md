@@ -2,6 +2,7 @@
 
 <p align="center"><strong>《三角洲行动》安卓开箱统计与特勤处自动制造工具</strong></p>
 <p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">v1.2.0 正式版</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.5">v1.2.5 测试版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
+<p align="center">《爆率手账》安卓端作者 <a href="https://github.com/Qiuye945y">秋叶里的叶子（Qiuye945y）</a> 已入驻爱发电。欢迎访问我的爱发电主页 <a href="https://ifdian.net/a/Qiuye945y">https://ifdian.net/a/Qiuye945y</a>，支持后续开发与维护。</p>
 
 [![爆率手账 v1.2.3 功能演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Cover.png)](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4)
 
