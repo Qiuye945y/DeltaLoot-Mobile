@@ -1,14 +1,14 @@
 <h1 align="center">爆率手账 · DeltaLoot Mobile</h1>
 
 <p align="center"><strong>《三角洲行动》安卓开箱统计与特勤处自动制造工具</strong></p>
-<p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">v1.2.0 正式版</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.6">v1.2.6 测试版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0">v1.2.0 正式版</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.8">v1.2.8 测试版</a>　·　<a href="docs/USAGE.md">使用指南</a>　·　<a href="docs/PRIVACY.md">权限与隐私</a>　·　<a href="CHANGELOG.md">版本沿革</a>　·　<a href="https://github.com/Qiuye945y/DeltaLoot-Mobile/issues">反馈问题</a></p>
 <p align="center">《爆率手账》安卓端作者 <a href="https://github.com/Qiuye945y">秋叶里的叶子（Qiuye945y）</a> 已入驻爱发电。欢迎访问我的爱发电主页 <a href="https://ifdian.net/a/Qiuye945y">https://ifdian.net/a/Qiuye945y</a>，支持后续开发与维护。</p>
 
 [![爆率手账 v1.2.6 测试版，开箱识别与战利品独立统计](docs/images/cover-v1.2.6.png)](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.6)
 
-[下载 v1.2.6 测试版 APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.6/DeltaLoot-Mobile-v1.2.6.apk) · [查看更新说明](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.6) · [v1.2.3 轻量版演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4) · [1080p60 高码率原片](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Promo-1080p60.mp4)
+[下载 v1.2.8 测试版 APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.8/DeltaLoot-Mobile-v1.2.8-1220.apk) · [查看更新说明](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.8) · [v1.2.3 轻量版演示](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Share-1080p60.mp4) · [1080p60 高码率原片](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.3/DeltaLoot-Mobile-v1.2.3-Promo-1080p60.mp4)
 
-上图展示 v1.2.6 的首页和战利品统计页。点击封面查看本版更新，往期视频保留在[历代宣传片](#历代宣传片)。
+上图为 v1.2.6 历史封面，展示该版的首页和战利品统计页。点击封面查看 v1.2.6 更新说明，往期视频保留在[历代宣传片](#历代宣传片)。
 
 今天搜了多少个保险箱，几箱出了金？工作台还有多久完工，下一轮该造什么？爆率手账把这两件事放在手机上完成。局内自动记录开箱，局后能逐条核对样本。离开对局后，可以按四站的完工时间领取产物，再按设好的队列续产。
 
@@ -59,11 +59,11 @@
 | 通道 | 下载与校验 |
 | --- | --- |
 | [正式版 v1.2.0](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.0) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/DeltaLoot-Mobile-v1.2.0-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.0/SHA256SUMS-v1.2.0.txt) |
-| [测试版 v1.2.6](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.6) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.6/DeltaLoot-Mobile-v1.2.6.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.6/DeltaLoot-Mobile-v1.2.6-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.6/SHA256SUMS-v1.2.6.txt) |
+| [测试版 v1.2.8](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/tag/v1.2.8) | [APK](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.8/DeltaLoot-Mobile-v1.2.8-1220.apk) · [完整源码](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.8/DeltaLoot-Mobile-v1.2.8-1220-source.zip) · [SHA-256](https://github.com/Qiuye945y/DeltaLoot-Mobile/releases/download/v1.2.8/SHA256SUMS-v1.2.8-1220.txt) |
 
-手机安装请选择 APK。自行构建请下载对应版本的 `DeltaLoot-Mobile-版本号-source.zip`。GitHub 自动生成的 Source code 压缩包只含项目文档和封面。
+手机安装请选择 APK。自行构建请下载对应版本的 安装表中的「完整源码」压缩包。GitHub 自动生成的 Source code 压缩包只含项目文档和封面。
 
-**升级前先导出 JSON，停止任务并关闭虚拟屏。** v1.2.6 测试版构建号为 59，v1.2.0 正式版为 31。使用相同签名可从正式版覆盖升级。安装测试版后通常无法直接覆盖退回旧正式版，关闭测试通道也不会降级。请勿为降级直接卸载，以免丢失本机记录。
+**升级前先导出 JSON，停止任务并关闭虚拟屏。** v1.2.8 测试版构建号为 81，v1.2.0 正式版为 31。使用相同签名可从正式版覆盖升级。安装测试版后通常无法直接覆盖退回旧正式版，关闭测试通道也不会降级。请勿为降级直接卸载，以免丢失本机记录。
 
 | 想使用的功能 | 设备与授权 |
 | --- | --- |
